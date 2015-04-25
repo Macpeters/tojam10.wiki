@@ -15,4 +15,4 @@ Seventh --- 1, 3, 5, 7
 Added 4th --- 1, 3, 4, 5
 
 
-
+[Home](https://github.com/Macpeters/tojam10/wiki)
