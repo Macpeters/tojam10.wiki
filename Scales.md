@@ -1,3 +1,5 @@
+1.0,  1.0,  0.5,  1.0,  1.0,  1.0,  0.5 Steps
+
 G A B C D E F# G
 
 D E F# G A B C# D
